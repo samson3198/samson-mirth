@@ -1,0 +1,2 @@
+# samson-mirth
+simple website
